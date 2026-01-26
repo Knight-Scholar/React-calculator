@@ -24,7 +24,7 @@ function App() {
 
       const newValue = [...input]
 
-      console.log('nwnwwnw:::: ',newValue);
+      console.log('nwnwwnwhhhhhhhhhhhhh:::: ',newValue);
       
       console.log('hehehe::: ',newValue.pop());
             console.log('nwnwwnw:::: ',newValue);
@@ -47,17 +47,17 @@ function App() {
   ];
 
   return (
-    <div className="frame">
-      <h1>React Calculator</h1>
+    <div className="bg-neutral-900 rounded-2xl ">
+      <h1 className='text-5xl'>React Calculator</h1>
           {input  || "0" }
-         <div className="bt">
-            <button id='ce'
+         <div className="grid grid-cols-6 gap-0.5 text-4xl">
+            <button className="bg-red-600 col-start-6 rounded-lg p-2 m-2"
             onClick={handleClear}
           >
             Clear
           </button> 
           {buttons.map((btn, i) => (
-            <button
+            <button className="bg-neutral-800 rounded-lg text-inherit p-2 m-2 hover:bg-[#646cff] cursor-pointer "
               key={i}
               onClick={() => {
  switch(btn){
